@@ -107,7 +107,7 @@ window.PACO = window.PACO || {};
     </div>
     <div class="container footer-bottom">
       <span>© 2026 ${site.name} · Du lịch cộng đồng</span>
-      <span>Website bài tập — dữ liệu & hình ảnh mang tính minh họa</span>
+      <span>make py Pham_minh_nhat</span>
     </div>
   </footer>`;
 
