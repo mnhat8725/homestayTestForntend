@@ -100,14 +100,14 @@ window.PACO = window.PACO || {};
       </div>
       <div>
         <h4>Liên hệ</h4>
-        <p>${site.address}</p>
+        <p>Xã Pà Cò, tỉnh Phú Thọ</p>
         <p>${site.hotline.name}</p>
         ${P.zalo.phoneLink(hot, "on-dark")}
       </div>
     </div>
     <div class="container footer-bottom">
       <span>© 2026 ${site.name} · Du lịch cộng đồng</span>
-      <span>make py Pham_minh_nhat</span>
+      <span>made by group </span>
     </div>
   </footer>`;
 
