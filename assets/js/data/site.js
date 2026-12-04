@@ -12,7 +12,7 @@ PACO.site = {
   // Số hotline chung — dùng cho nút Zalo nổi và các nút "Hỏi đường"
   hotline: {
     name: "Tổ du lịch cộng đồng Pà Cò",
-    phone: "0987000000",
+    phone: "0899577004",
   },
 
   // Tâm bản đồ (trung tâm xã Pà Cò)

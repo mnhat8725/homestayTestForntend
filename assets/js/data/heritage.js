@@ -41,7 +41,7 @@ PACO.heritage = [
       { term: "Cây chàm (Nhuộm lá)", tag: "Sắc xanh truyền thống", desc: "Lá chàm ngâm ủ với vôi tôi tạo thành cao chàm. Vải phải nhúng và phơi hàng chục lần để đạt màu xanh đen ánh tím." },
       { term: "Bút sáp đồng", tag: "Dụng cụ", desc: "Ngòi đồng gắn cán tre, đầu xẻ rãnh để giữ sáp nóng — mỗi người thường tự làm bút cho tay mình." },
     ],
-    contact: { name: "HTX Thổ cẩm Chà Đáy", phone: "0987000101" },
+    contact: { name: "HTX Thổ cẩm Chà Đáy", phone: "0899577004" },
     coords: { lat: 20.7428, lng: 104.9048 },
   },
   {
