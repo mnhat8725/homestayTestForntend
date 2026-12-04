@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lưu trú — Homestay Pà Cò</title>
+  <meta name="theme-color" content="#fbf7ef">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/variables.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/pages.css">
+</head>
+<body data-page="luu-tru" data-root="..">
+  <main class="container">
+    <header class="page-head">
+      <nav class="breadcrumb"><a href="../index.html">Trang chủ</a><span>Lưu trú</span></nav>
+      <div class="page-head-row">
+        <div>
+          <span class="eyebrow">Lưu trú cộng đồng</span>
+          <h1 class="h-page">Homestay giữa biển mây Pà Cò</h1>
+          <p class="lead">Ngủ nhà sàn, nhà trình tường hay bungalow giữa đồi chè — mỗi nơi do chính một gia đình người Mông quản lý.</p>
+        </div>
+      </div>
+    </header>
+
+    <div class="note">
+      <i data-icon="info" data-size="20"></i>
+      <div><b>Đặt phòng trực tiếp qua Zalo.</b> Bấm vào số điện thoại bên dưới mỗi homestay để nhắn tin cho chủ nhà, hỏi phòng trống và giá theo ngày.</div>
+    </div>
+
+    <div class="filter-bar">
+      <div class="chips" id="hamlet-filter" role="group" aria-label="Lọc theo xóm"></div>
+      <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+        <span class="result-count" id="result-count"></span>
+        <label class="visually-hidden" for="sort">Sắp xếp</label>
+        <select class="input" id="sort">
+          <option value="default">Sắp xếp: Nổi bật</option>
+          <option value="price-asc">Giá thấp → cao</option>
+          <option value="price-desc">Giá cao → thấp</option>
+          <option value="rating">Đánh giá cao nhất</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="grid-3" id="stay-list"></div>
+  </main>
+
+  <script src="../assets/js/data/site.js"></script>
+  <script src="../assets/js/data/homestays.js"></script>
+  <script src="../assets/js/core/utils.js"></script>
+  <script src="../assets/js/core/icons.js"></script>
+  <script src="../assets/js/core/media.js"></script>
+  <script src="../assets/js/core/zalo.js"></script>
+  <script src="../assets/js/core/cards.js"></script>
+  <script src="../assets/js/core/layout.js"></script>
+  <script src="../assets/js/pages/stays.js"></script>
+</body>
+</html>

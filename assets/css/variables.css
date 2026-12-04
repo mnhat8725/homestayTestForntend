@@ -1,0 +1,48 @@
+/* =========================================================
+   BIẾN MÀU SẮC & KÍCH THƯỚC (bảng màu theo phong cách HanoiGo)
+   Đổi màu toàn bộ website chỉ cần sửa ở file này.
+   ========================================================= */
+:root {
+  /* Nền & chữ */
+  --bg: #fbf7ef;            /* nền giấy kem */
+  --surface: #ffffff;       /* nền thẻ */
+  --surface-2: #f4ecdf;     /* nền phụ, ô chọn */
+  --surface-3: #efe4d2;
+  --ink: #2a2118;           /* chữ chính - nâu đậm */
+  --ink-2: #3d342a;         /* chữ bài viết */
+  --muted: #5c5142;         /* chữ phụ */
+  --muted-2: #8a7d6a;
+  --line: rgba(42, 33, 24, 0.08);
+  --line-strong: rgba(42, 33, 24, 0.16);
+
+  /* Màu thương hiệu */
+  --primary: #c93b2b;       /* đỏ sơn mài */
+  --primary-dark: #a82f22;
+  --primary-soft: rgba(201, 59, 43, 0.08);
+  --primary-ink: #fff3e6;
+  --gold: #d9a13b;          /* vàng đồng */
+  --gold-light: #f2c14e;
+  --gold-soft: #fbf0d9;
+  --success: #3e8e5a;
+  --zalo: #0068ff;
+
+  /* Chữ */
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Bo góc & đổ bóng */
+  --radius-sm: 10px;
+  --radius: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 28px;
+  --shadow-sm: 0 1px 3px rgba(31, 36, 48, 0.08);
+  --shadow: 0 10px 30px rgba(42, 33, 24, 0.08);
+  --shadow-lg: 0 12px 40px rgba(42, 33, 24, 0.2);
+  --shadow-primary: 0 8px 20px rgba(201, 59, 43, 0.35);
+
+  /* Bố cục */
+  --container: 1200px;
+  --header-h: 68px;
+  --tabbar-h: 64px;
+}

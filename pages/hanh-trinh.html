@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lên lịch trình — Pà Cò</title>
+  <meta name="theme-color" content="#fbf7ef">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/variables.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/pages.css">
+</head>
+<body data-page="hanh-trinh" data-root="..">
+  <main class="container">
+    <header class="page-head">
+      <nav class="breadcrumb"><a href="../index.html">Trang chủ</a><span>Hành trình</span></nav>
+      <span class="eyebrow">Lên kế hoạch chuyến đi · Quốc lộ 6</span>
+      <h1 class="h-page">Thiết kế lịch trình<br>khám phá Pà Cò</h1>
+      <p class="lead">Cách trung tâm Hà Nội khoảng 165 km về phía Tây Bắc, Pà Cò phù hợp cho những chuyến đi cuối tuần từ 2 đến 3 ngày. Chọn nhịp độ trải nghiệm phù hợp bên dưới.</p>
+    </header>
+
+    <div class="planner">
+      <!-- ===== Cột trái: tùy chọn ===== -->
+      <div class="planner-controls">
+        <div class="card card-pad">
+          <div class="control-group">
+            <span class="field-label">01. Thời gian lưu trú</span>
+            <div class="segmented is-full" id="duration"></div>
+          </div>
+          <div class="control-group">
+            <span class="field-label">02. Trọng tâm trải nghiệm</span>
+            <div class="chips" id="focus"></div>
+          </div>
+          <div class="control-group">
+            <label class="check">
+              <input type="checkbox" id="market" checked>
+              <span>Sắp xếp sáng ngày thứ hai vào đúng <b>Chủ Nhật</b> để đi chợ phiên Pà Cò</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Form nhận cẩm nang — gửi qua Zalo (không cần máy chủ) -->
+        <div class="card card-pad">
+          <h2 class="serif" style="font-size:24px;line-height:1.3">Nhận cẩm nang điểm bản<br>& danh sách homestay</h2>
+          <p class="muted small" style="margin:8px 0 20px">Gửi thời gian dự kiến qua Zalo, tổ du lịch cộng đồng sẽ gửi bạn tọa độ săn mây và các homestay còn phòng.</p>
+          <form class="form" id="guide-form" novalidate>
+            <div class="field">
+              <label for="g-name">Họ và tên</label>
+              <input class="input" id="g-name" placeholder="Ví dụ: Nguyễn Minh Anh" autocomplete="name">
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="g-people">Số người</label>
+                <input class="input" id="g-people" type="number" min="1" value="2">
+              </div>
+              <div class="field">
+                <label for="g-date">Ngày đi dự kiến</label>
+                <input class="input" id="g-date" type="date">
+              </div>
+            </div>
+            <div class="field">
+              <label for="g-period">Khoảng thời gian</label>
+              <select class="input" id="g-period">
+                <option>Tháng 1 – 3 (Mùa hoa mận, hoa đào)</option>
+                <option>Tháng 4 – 6 (Mùa chè búp, mận chín)</option>
+                <option>Tháng 7 – 9 (Mùa lúa nương)</option>
+                <option>Tháng 10 – 12 (Mùa biển mây)</option>
+              </select>
+            </div>
+            <p class="field-error" id="g-error"></p>
+            <button class="btn btn-primary btn-block" type="submit">Nhận cẩm nang qua Zalo</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- ===== Cột phải: kết quả ===== -->
+      <section class="plan-panel" aria-live="polite">
+        <div class="plan-panel-head">
+          <div>
+            <div class="mono" id="plan-sub"></div>
+            <h2>Lịch trình gợi ý chi tiết</h2>
+          </div>
+          <div class="plan-actions">
+            <button class="btn btn-ghost btn-sm" type="button" id="copy-plan"><i data-icon="copy" data-size="16"></i> Sao chép</button>
+            <button class="btn btn-zalo btn-sm" type="button" id="send-plan"><i data-icon="chat" data-size="16"></i> Gửi qua Zalo</button>
+          </div>
+        </div>
+        <div id="plan-days"></div>
+        <div class="plan-suggest" id="plan-suggest"></div>
+      </section>
+    </div>
+  </main>
+
+  <script src="../assets/js/data/site.js"></script>
+  <script src="../assets/js/data/homestays.js"></script>
+  <script src="../assets/js/data/itinerary.js"></script>
+  <script src="../assets/js/core/utils.js"></script>
+  <script src="../assets/js/core/icons.js"></script>
+  <script src="../assets/js/core/media.js"></script>
+  <script src="../assets/js/core/zalo.js"></script>
+  <script src="../assets/js/core/cards.js"></script>
+  <script src="../assets/js/core/layout.js"></script>
+  <script src="../assets/js/pages/planner.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bản đồ — Pà Cò</title>
+  <meta name="theme-color" content="#fbf7ef">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/variables.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/pages.css">
+</head>
+<body data-page="ban-do" data-root="..">
+  <main class="container">
+    <header class="page-head" style="padding-bottom:20px">
+      <nav class="breadcrumb"><a href="../index.html">Trang chủ</a><span>Bản đồ</span></nav>
+      <h1 class="h-page">Bản đồ Pà Cò</h1>
+    </header>
+
+    <div class="map-layout">
+      <div class="place-panel">
+        <div class="segmented is-full" id="place-filter">
+          <button type="button" data-type="all" class="is-active">Tất cả</button>
+          <button type="button" data-type="stay">Lưu trú</button>
+          <button type="button" data-type="heritage">Điểm đến</button>
+        </div>
+        <div class="place-list" id="place-list"></div>
+      </div>
+      <div class="map-wrap">
+        <iframe id="map" title="Bản đồ Pà Cò"></iframe>
+      </div>
+    </div>
+  </main>
+
+  <script src="../assets/js/data/site.js"></script>
+  <script src="../assets/js/data/homestays.js"></script>
+  <script src="../assets/js/data/heritage.js"></script>
+  <script src="../assets/js/core/utils.js"></script>
+  <script src="../assets/js/core/icons.js"></script>
+  <script src="../assets/js/core/media.js"></script>
+  <script src="../assets/js/core/zalo.js"></script>
+  <script src="../assets/js/core/cards.js"></script>
+  <script src="../assets/js/core/layout.js"></script>
+  <script src="../assets/js/pages/map.js"></script>
+</body>
+</html>

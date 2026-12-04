@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pà Cò — Miền mây trắng & sắc chàm Mông</title>
+  <meta name="description" content="Cổng thông tin du lịch cộng đồng xã Pà Cò, Mai Châu, Hòa Bình: di sản, chợ phiên, bốn mùa và homestay.">
+  <meta name="theme-color" content="#fbf7ef">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/variables.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+
+<!-- data-page: tên trang (để sáng menu) · data-root: đường dẫn về thư mục gốc -->
+<body data-page="home" data-root=".">
+  <main>
+    <!-- ========== BANNER ========== -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-card">
+          <span class="ph-sun"></span>
+          <svg class="hero-art" viewBox="0 0 1200 420" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0 210 L90 150 L160 190 L260 90 L350 170 L430 120 L520 190 L620 70 L720 160 L800 110 L900 180 L1000 80 L1100 150 L1200 110 V420 H0Z" fill="#fff" fill-opacity=".18"/>
+            <path d="M0 250 Q150 215 300 245 T600 236 T900 244 T1200 232 V420 H0Z" fill="#fff" fill-opacity=".55"/>
+            <path d="M0 270 Q200 250 400 272 T800 262 T1200 268 V420 H0Z" fill="#fff" fill-opacity=".35"/>
+            <path d="M0 330 L110 260 L190 310 L300 240 L400 320 L520 270 L640 330 L760 255 L880 320 L1000 270 L1100 310 L1200 280 V420 H0Z" fill="#2a2118" fill-opacity=".45"/>
+            <path d="M0 380 L160 330 L300 372 L460 340 L620 385 L800 345 L960 380 L1200 350 V420 H0Z" fill="#2a2118" fill-opacity=".55"/>
+          </svg>
+          <div class="hero-shade"></div>
+          <span class="hero-coord">20°44'15"N · 104°54'52"E — Bình minh thung lũng Pà Cò</span>
+
+          <div class="hero-content">
+            <span class="eyebrow">Xã Pà Cò · Mai Châu · Hòa Bình</span>
+            <h1 class="hero-poem">
+              <span>Nghìn mét mây trắng</span>
+              <span>Vạn nét sáp ong</span>
+              <span>Một Pà Cò chờ bạn ghé thăm</span>
+            </h1>
+            <p>Cổng du lịch cộng đồng của Pà Cò — di sản người Mông, chợ phiên, bốn mùa và những homestay giữa biển mây, tất cả trong một nơi.</p>
+            <div class="hero-actions">
+              <a class="btn btn-gold" href="pages/hanh-trinh.html">Lập kế hoạch chuyến đi <i data-icon="arrowRight" data-size="18"></i></a>
+              <a class="btn btn-light" href="pages/luu-tru.html"><i data-icon="bed" data-size="18"></i> Tìm homestay</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 thông số: lấy từ assets/js/data/site.js -->
+        <div class="facts" id="facts"></div>
+      </div>
+    </section>
+
+    <!-- ========== DANH MỤC ========== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Khám phá</span>
+            <h2 class="h-section">Bạn muốn trải nghiệm gì ở Pà Cò?</h2>
+          </div>
+        </div>
+
+        <div class="tiles">
+          <a class="tile t-red" href="pages/di-san.html">
+            <span class="tile-icon"><i data-icon="landmark" data-size="24"></i></span>
+            <h3>Di sản văn hóa</h3>
+            <p>Vẽ sáp ong, nhà trình tường, trang phục Mông.</p>
+            <span class="tile-go"><i data-icon="arrowRight" data-size="18"></i></span>
+          </a>
+          <a class="tile t-gold" href="pages/cho-phien.html">
+            <span class="tile-icon"><i data-icon="basket" data-size="24"></i></span>
+            <h3>Chợ phiên</h3>
+            <p>Sáng Chủ Nhật hằng tuần tại trung tâm xã.</p>
+            <span class="tile-go"><i data-icon="arrowRight" data-size="18"></i></span>
+          </a>
+          <a class="tile t-brown" href="pages/di-san.html?cat=am-thuc">
+            <span class="tile-icon"><i data-icon="bowl" data-size="24"></i></span>
+            <h3>Ẩm thực</h3>
+            <p>Thắng cố, mèn mén, rượu ngô men lá.</p>
+            <span class="tile-go"><i data-icon="arrowRight" data-size="18"></i></span>
+          </a>
+          <a class="tile t-green" href="pages/di-san.html?cat=thien-nhien">
+            <span class="tile-icon"><i data-icon="mountain" data-size="24"></i></span>
+            <h3>Thiên nhiên</h3>
+            <p>Biển mây, đồi chè Shan Tuyết cổ thụ.</p>
+            <span class="tile-go"><i data-icon="arrowRight" data-size="18"></i></span>
+          </a>
+          <a class="tile t-red" href="pages/luu-tru.html">
+            <span class="tile-icon"><i data-icon="bed" data-size="24"></i></span>
+            <h3>Lưu trú</h3>
+            <p>Homestay cộng đồng — đặt trực tiếp qua Zalo.</p>
+            <span class="tile-go"><i data-icon="arrowRight" data-size="18"></i></span>
+          </a>
+          <a class="tile t-gold" href="pages/bon-mua.html">
+            <span class="tile-icon"><i data-icon="sun" data-size="24"></i></span>
+            <h3>Bốn mùa</h3>
+            <p>Đi tháng nào đẹp nhất? Xem lịch 12 tháng.</p>
+            <span class="tile-go"><i data-icon="arrowRight" data-size="18"></i></span>
+          </a>
+          <a class="tile t-indigo" href="pages/hanh-trinh.html">
+            <span class="tile-icon"><i data-icon="route" data-size="24"></i></span>
+            <h3>Hành trình</h3>
+            <p>Tự tạo lịch trình 2N1Đ hoặc 3N2Đ.</p>
+            <span class="tile-go"><i data-icon="arrowRight" data-size="18"></i></span>
+          </a>
+          <a class="tile t-blue" href="pages/ban-do.html">
+            <span class="tile-icon"><i data-icon="map" data-size="24"></i></span>
+            <h3>Bản đồ</h3>
+            <p>Vị trí homestay, điểm ngắm mây, chợ phiên.</p>
+            <span class="tile-go"><i data-icon="arrowRight" data-size="18"></i></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== HOMESTAY NỔI BẬT ========== -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Lưu trú cộng đồng</span>
+            <h2 class="h-section">Homestay nổi bật</h2>
+            <p class="lead">Bấm vào số điện thoại để nhắn Zalo trực tiếp cho chủ nhà.</p>
+          </div>
+          <a class="link-arrow" href="pages/luu-tru.html">Xem tất cả <i data-icon="arrowRight" data-size="18"></i></a>
+        </div>
+        <div class="grid-3" id="featured-stays"></div>
+      </div>
+    </section>
+
+    <!-- ========== DI SẢN ========== -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Hồ sơ văn hóa & cảnh quan</span>
+            <h2 class="h-section">Những lớp trầm tích làm nên Pà Cò</h2>
+          </div>
+          <a class="link-arrow" href="pages/di-san.html">Tất cả di sản <i data-icon="arrowRight" data-size="18"></i></a>
+        </div>
+        <div class="grid-3" id="featured-stories"></div>
+      </div>
+    </section>
+
+    <!-- ========== KÊU GỌI ========== -->
+    <section class="container">
+      <div class="cta-band">
+        <div>
+          <h2>Chưa biết bắt đầu từ đâu?</h2>
+          <p>Chọn số ngày và kiểu trải nghiệm, chúng tôi gợi ý lịch trình chi tiết và homestay phù hợp — gửi qua Zalo chỉ với một chạm.</p>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="pages/hanh-trinh.html">Lên lịch trình <i data-icon="arrowRight" data-size="18"></i></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Dữ liệu -->
+  <script src="assets/js/data/site.js"></script>
+  <script src="assets/js/data/homestays.js"></script>
+  <script src="assets/js/data/heritage.js"></script>
+  <!-- Lõi dùng chung -->
+  <script src="assets/js/core/utils.js"></script>
+  <script src="assets/js/core/icons.js"></script>
+  <script src="assets/js/core/media.js"></script>
+  <script src="assets/js/core/zalo.js"></script>
+  <script src="assets/js/core/cards.js"></script>
+  <script src="assets/js/core/layout.js"></script>
+  <!-- Riêng trang này -->
+  <script src="assets/js/pages/home.js"></script>
+</body>
+</html>
