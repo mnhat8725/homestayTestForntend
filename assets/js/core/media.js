@@ -10,7 +10,7 @@ window.PACO = window.PACO || {};
     <svg class="ph-art" viewBox="0 0 400 200" preserveAspectRatio="none" aria-hidden="true">
       <path d="M0 118 L40 82 L72 104 L112 52 L152 98 L192 70 L232 108 L272 40 L312 94 L352 64 L400 98 V200 H0Z" fill="#fff" fill-opacity=".26"/>
       <path d="M0 140 Q60 120 120 138 T240 130 T400 136 V200 H0Z" fill="#fff" fill-opacity=".62"/>
-      <path d="M0 172 L50 136 L92 160 L140 122 L190 166 L240 140 L290 170 L340 132 L400 160 V200 H0Z" fill="#2a2118" fill-opacity=".34"/>
+      <path d="M0 172 L50 136 L92 160 L140 122 L190 166 L240 140 L290 170 L340 132 L400 160 V200 H0Z" fill="#1f3a2e" fill-opacity=".34"/>
     </svg>`;
 
   /**

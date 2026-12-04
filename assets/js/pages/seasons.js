@@ -1,7 +1,7 @@
 /* Trang Bốn mùa: thẻ từng mùa + lịch 12 tháng */
 (function (P) {
   // Màu đại diện từng mùa (khớp với tone ảnh minh họa)
-  const seasonColor = { xuan: "#e07a52", ha: "#557f4d", thu: "#cf9666", dong: "#8a97a8" };
+  const seasonColor = { xuan: "#c9967c", ha: "#6f9a6f", thu: "#c4a06a", dong: "#8fa1ad" };
 
   P.$("#season-grid").innerHTML = P.seasons
     .map(

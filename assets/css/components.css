@@ -45,22 +45,22 @@
 }
 
 .tone-mist {
-  background: linear-gradient(180deg, #f6c98b 0%, #e8a879 38%, #b7aac0 100%);
+  background: linear-gradient(180deg, #eef0e2 0%, #c3d3c4 45%, #8ea99b 100%);
 }
 .tone-indigo {
-  background: linear-gradient(165deg, #6a6f9e 0%, #3d4475 55%, #252a4d 100%);
+  background: linear-gradient(170deg, #c9d4dc 0%, #8a9fb0 50%, #556b7d 100%);
 }
 .tone-tea {
-  background: linear-gradient(170deg, #e7ecc4 0%, #a4bb82 50%, #557f4d 100%);
+  background: linear-gradient(170deg, #e6edd6 0%, #a9c196 50%, #5f8566 100%);
 }
 .tone-earth {
-  background: linear-gradient(170deg, #f3d9b1 0%, #cf9666 52%, #7f4f31 100%);
+  background: linear-gradient(170deg, #f1e6cf 0%, #cdb084 52%, #86694b 100%);
 }
 .tone-dusk {
-  background: linear-gradient(170deg, #ffd5a3 0%, #e07a52 45%, #9b3a2c 100%);
+  background: linear-gradient(170deg, #f6e3c6 0%, #d9ad86 48%, #94705a 100%);
 }
 .tone-snow {
-  background: linear-gradient(180deg, #f2f2ee 0%, #c9d0d9 55%, #8a97a8 100%);
+  background: linear-gradient(180deg, #f1f3f1 0%, #cbd5d4 55%, #8fa0a4 100%);
 }
 
 .media-badge {
@@ -128,7 +128,7 @@
 
 .tag-gold {
   background: var(--gold-soft);
-  color: #8a5d10;
+  color: #7a5a24;
 }
 
 .tags {
@@ -273,10 +273,10 @@
   gap: 12px;
   align-items: flex-start;
   background: var(--gold-soft);
-  border: 1px solid rgba(217, 161, 59, 0.4);
+  border: 1px solid rgba(196, 149, 74, 0.35);
   border-radius: var(--radius);
   padding: 14px 18px;
-  color: #6b4e16;
+  color: #6a5424;
   font-size: 14.5px;
 }
 
@@ -757,7 +757,7 @@
   transform: translate(-50%, 20px);
   max-width: calc(100vw - 32px);
   background: var(--ink);
-  color: #fff3e6;
+  color: var(--primary-ink);
   padding: 12px 20px;
   border-radius: 14px;
   font-size: 14.5px;
@@ -790,7 +790,7 @@
 .modal-backdrop {
   position: absolute;
   inset: 0;
-  background: rgba(42, 33, 24, 0.5);
+  background: rgba(31, 43, 36, 0.5);
 }
 
 .modal-panel {

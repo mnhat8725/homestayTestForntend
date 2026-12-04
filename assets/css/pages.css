@@ -15,7 +15,7 @@
   display: flex;
   align-items: flex-end;
   color: var(--primary-ink);
-  background: linear-gradient(172deg, #f7cf93 0%, #e99566 30%, #b5543e 58%, #5e2a22 86%, #3a201b 100%);
+  background: linear-gradient(172deg, #f3dfb6 0%, #d6dcbf 26%, #98b39c 50%, #557a66 74%, #2c463a 100%);
 }
 
 .hero-card .ph-sun {
@@ -38,7 +38,7 @@
 .hero-shade {
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, rgba(42, 24, 18, 0.55) 0%, rgba(42, 24, 18, 0.15) 60%, transparent 100%);
+  background: linear-gradient(90deg, rgba(22, 38, 30, 0.6) 0%, rgba(22, 38, 30, 0.18) 60%, transparent 100%);
 }
 
 .hero-content {
@@ -87,8 +87,8 @@
   top: 22px;
   right: 26px;
   font: 500 12px/1 var(--font-mono);
-  color: rgba(255, 243, 230, 0.85);
-  background: rgba(42, 24, 18, 0.28);
+  color: rgba(241, 245, 238, 0.9);
+  background: rgba(22, 38, 30, 0.32);
   padding: 8px 12px;
   border-radius: 999px;
 }
@@ -158,12 +158,12 @@
   transform: translateX(3px);
 }
 
-.tile.t-red { --tile: #c93b2b; }
-.tile.t-gold { --tile: #c98a1b; }
-.tile.t-green { --tile: #3e8e5a; }
-.tile.t-indigo { --tile: #3d4475; }
-.tile.t-brown { --tile: #7f4f31; }
-.tile.t-blue { --tile: #0068ff; }
+.tile.t-red { --tile: #b06a4f; }
+.tile.t-gold { --tile: #a97f3a; }
+.tile.t-green { --tile: #4f7d5c; }
+.tile.t-indigo { --tile: #56708a; }
+.tile.t-brown { --tile: #86694b; }
+.tile.t-blue { --tile: #4a7fa3; }
 
 /* Dải kêu gọi hành động */
 .cta-band {
@@ -177,7 +177,7 @@
   padding: 48px;
   border-radius: var(--radius-xl);
   background: var(--ink);
-  color: #f4ecdf;
+  color: #e6ece3;
 }
 
 .cta-band::after {
@@ -188,12 +188,12 @@
   width: 280px;
   height: 280px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(242, 193, 78, 0.35), transparent 70%);
+  background: radial-gradient(circle, rgba(227, 185, 106, 0.28), transparent 70%);
 }
 
 .cta-band h2 {
   font: 700 clamp(24px, 3vw, 34px) / 1.2 var(--font-serif);
-  color: #fff3e6;
+  color: var(--primary-ink);
 }
 
 .cta-band p {
@@ -573,7 +573,7 @@
 .season-tip {
   margin-top: auto;
   font-size: 13.5px;
-  color: #6b4e16;
+  color: #6a5424;
   background: var(--gold-soft);
   padding: 10px 12px;
   border-radius: 12px;
@@ -733,7 +733,7 @@
 
 .place-dot.is-heritage {
   background: var(--gold-soft);
-  color: #8a5d10;
+  color: #7a5a24;
 }
 
 .place-item b {

@@ -214,13 +214,13 @@ main {
 }
 
 .btn-light {
-  background: rgba(255, 243, 230, 0.14);
-  border-color: rgba(255, 243, 230, 0.4);
+  background: rgba(241, 245, 238, 0.14);
+  border-color: rgba(241, 245, 238, 0.45);
   color: var(--primary-ink);
 }
 
 .btn-light:hover {
-  background: rgba(255, 243, 230, 0.26);
+  background: rgba(241, 245, 238, 0.26);
 }
 
 .btn-zalo {

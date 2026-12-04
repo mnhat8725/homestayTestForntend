@@ -7,7 +7,7 @@
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(251, 247, 239, 0.88);
+  background: rgba(245, 244, 238, 0.88);
   backdrop-filter: saturate(160%) blur(12px);
   -webkit-backdrop-filter: saturate(160%) blur(12px);
   border-bottom: 1px solid var(--line);
@@ -99,7 +99,7 @@
 .drawer-backdrop {
   position: absolute;
   inset: 0;
-  background: rgba(42, 33, 24, 0.45);
+  background: rgba(31, 43, 36, 0.45);
   opacity: 0;
   transition: opacity 0.25s;
 }
@@ -238,7 +238,7 @@
 .site-footer {
   margin-top: 80px;
   background: var(--ink);
-  color: #e9dfcf;
+  color: #dfe6dc;
   padding: 56px 0 24px;
 }
 
@@ -259,7 +259,7 @@
 .footer-grid a:not(.zalo-phone) {
   display: block;
   padding: 4px 0;
-  color: #e9dfcf;
+  color: #dfe6dc;
   opacity: 0.85;
 }
 
@@ -275,7 +275,7 @@
 }
 
 .footer-brand .brand-text {
-  color: #fff3e6;
+  color: var(--primary-ink);
   margin-bottom: 14px;
 }
 
@@ -290,7 +290,7 @@
 .footer-bottom {
   margin-top: 40px;
   padding-top: 20px;
-  border-top: 1px solid rgba(255, 243, 230, 0.12);
+  border-top: 1px solid rgba(241, 245, 238, 0.12);
   display: flex;
   justify-content: space-between;
   gap: 12px;
@@ -347,7 +347,7 @@
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
     border-top: 1px solid var(--line);
-    box-shadow: 0 -4px 16px rgba(42, 33, 24, 0.08);
+    box-shadow: 0 -4px 16px rgba(31, 43, 36, 0.08);
     padding-bottom: env(safe-area-inset-bottom);
   }
 

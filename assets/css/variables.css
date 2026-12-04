@@ -1,29 +1,30 @@
 /* =========================================================
-   BIẾN MÀU SẮC & KÍCH THƯỚC (bảng màu theo phong cách HanoiGo)
+   BIẾN MÀU SẮC & KÍCH THƯỚC — tông núi rừng dịu mắt
+   (bố cục theo phong cách HanoiGo)
    Đổi màu toàn bộ website chỉ cần sửa ở file này.
    ========================================================= */
 :root {
   /* Nền & chữ */
-  --bg: #fbf7ef;            /* nền giấy kem */
+  --bg: #f5f4ee;            /* nền sương sớm */
   --surface: #ffffff;       /* nền thẻ */
-  --surface-2: #f4ecdf;     /* nền phụ, ô chọn */
-  --surface-3: #efe4d2;
-  --ink: #2a2118;           /* chữ chính - nâu đậm */
-  --ink-2: #3d342a;         /* chữ bài viết */
-  --muted: #5c5142;         /* chữ phụ */
-  --muted-2: #8a7d6a;
-  --line: rgba(42, 33, 24, 0.08);
-  --line-strong: rgba(42, 33, 24, 0.16);
+  --surface-2: #ebeee5;     /* nền phụ, ô chọn - xanh rêu nhạt */
+  --surface-3: #dfe5d8;
+  --ink: #1f2b24;           /* chữ chính - xanh thông đậm */
+  --ink-2: #33403a;         /* chữ bài viết */
+  --muted: #56635b;         /* chữ phụ */
+  --muted-2: #849086;
+  --line: rgba(31, 43, 36, 0.08);
+  --line-strong: rgba(31, 43, 36, 0.16);
 
   /* Màu thương hiệu */
-  --primary: #c93b2b;       /* đỏ sơn mài */
-  --primary-dark: #a82f22;
-  --primary-soft: rgba(201, 59, 43, 0.08);
-  --primary-ink: #fff3e6;
-  --gold: #d9a13b;          /* vàng đồng */
-  --gold-light: #f2c14e;
-  --gold-soft: #fbf0d9;
-  --success: #3e8e5a;
+  --primary: #3f6f52;       /* xanh rừng */
+  --primary-dark: #2f563f;
+  --primary-soft: rgba(63, 111, 82, 0.1);
+  --primary-ink: #f1f5ee;
+  --gold: #c4954a;          /* vàng đất */
+  --gold-light: #e3b96a;
+  --gold-soft: #f5ecd9;
+  --success: #5b8a5f;       /* xanh rêu */
   --zalo: #0068ff;
 
   /* Chữ */
@@ -36,10 +37,10 @@
   --radius: 16px;
   --radius-lg: 24px;
   --radius-xl: 28px;
-  --shadow-sm: 0 1px 3px rgba(31, 36, 48, 0.08);
-  --shadow: 0 10px 30px rgba(42, 33, 24, 0.08);
-  --shadow-lg: 0 12px 40px rgba(42, 33, 24, 0.2);
-  --shadow-primary: 0 8px 20px rgba(201, 59, 43, 0.35);
+  --shadow-sm: 0 1px 3px rgba(31, 43, 36, 0.08);
+  --shadow: 0 10px 30px rgba(31, 43, 36, 0.08);
+  --shadow-lg: 0 12px 40px rgba(31, 43, 36, 0.18);
+  --shadow-primary: 0 8px 20px rgba(63, 111, 82, 0.28);
 
   /* Bố cục */
   --container: 1200px;
